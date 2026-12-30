@@ -27,7 +27,7 @@ func main() {
 		BodyLimit: 20 * 1024 * 1024, // 20 MB
 	})
 	app.Use(cors.New(cors.Config{
-		AllowOrigins:     "http://localhost:5173", // Exact origin, NOT "*"
+		AllowOrigins:     "https://rivize-ui.vercel.app,http://localhost:5173", // Exact origin, NOT "*"
 		AllowHeaders:     "Origin, Content-Type, Accept, Authorization",
 		AllowMethods:     "GET, POST, PUT, PATCH, DELETE, OPTIONS",
 		AllowCredentials: true, // Required when frontend uses credentials: "include"
