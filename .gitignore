@@ -1,0 +1,31 @@
+# Environment & secrets (CRITICAL - contains B2 keys, NeonDB URL, JWT_SECRET)
+.env
+.env.*
+!.env.example
+
+# Compiled Go binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+bin/
+dist/
+main
+server
+
+# Go test & coverage output
+*.test
+*.out
+coverage.txt
+
+# Local uploads / temp files
+tmp/
+uploads/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+vendor/
